@@ -1,0 +1,5 @@
+{
+  "loan_id": "abc12345-xyz",
+  "status": "processing",
+  "decision_eta": "2025-11-09T18:00:00Z"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "success",
+  "user_id": "3a12b8d0-ff24-4b22-b6a9-3c35d4f9181a",
+  "ocr_result": {
+    "nik": "3201123456789001",
+    "full_name": "Budi Santoso",
+    "birth_date": "1995-01-12",
+    "address": "Jl. Merdeka No. 1, Jakarta",
+    "validity": "2025-12-31"
+  },
+  "face_match_score": 0.93,
+  "kyc_status": "verified"
